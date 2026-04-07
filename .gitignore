@@ -1,0 +1,16 @@
+# Raw CMS data files (too large for GitHub)
+data/*.csv
+!data/processed_hcps.csv
+data/*.json
+
+# Raw download directories
+Medicare*/
+NPPES*/
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
